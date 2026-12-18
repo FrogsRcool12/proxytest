@@ -5,94 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Frogs Proxy</title>
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      min-height: 100vh;
-      background: #10101a;
-      color: white;
-      font-family: Arial, sans-serif;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-    }
-
-    .container {
-      width: 90%;
-      max-width: 700px;
-      text-align: center;
-    }
-
-    .logo {
-      font-size: 42px;
-      font-weight: bold;
-      margin-bottom: 12px;
-    }
-
-    .logo span {
-      color: #a78bfa;
-    }
-
-    .subtitle {
-      color: #9999ad;
-      margin-bottom: 35px;
-    }
-
-    .search-box {
-      display: flex;
-      background: #202032;
-      border: 1px solid #383850;
-      border-radius: 12px;
-      padding: 8px;
-      gap: 8px;
-    }
-
-    input {
-      flex: 1;
-      min-width: 0;
-      background: transparent;
-      border: none;
-      outline: none;
-      color: white;
-      padding: 12px;
-      font-size: 16px;
-    }
-
-    input::placeholder {
-      color: #85859a;
-    }
-
-    button {
-      background: #8b5cf6;
-      border: none;
-      border-radius: 8px;
-      padding: 12px 22px;
-      color: white;
-      font-size: 15px;
-      cursor: pointer;
-    }
-
-    button:hover {
-      background: #7c3aed;
-    }
-
-    #message {
-      margin-top: 20px;
-      color: #b5a2ff;
-      font-size: 14px;
-    }
-
-    .footer {
-      margin-top: 65px;
-      color: #66667c;
-      font-size: 12px;
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -121,22 +34,6 @@
       FrogsProxy · Made with GitHub
     </div>
   </main>
-
-  <script>
-    document.getElementById("proxyForm").addEventListener("submit", function(e) {
-      e.preventDefault();
-
-      const url = document.getElementById("urlInput").value.trim();
-      const message = document.getElementById("message");
-
-      if (!url) {
-        message.textContent = "Please enter a website address.";
-        return;
-      }
-
-      message.textContent =
-        "Your homepage is working! Proxy browsing will be configured separately.";
-    });
-  </script>
-</body>
+    <script src="script.js"></script>
+ </body>
 </html>
