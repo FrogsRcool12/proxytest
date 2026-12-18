@@ -4,36 +4,102 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Frogs Proxy</title>
+  <title>FrogsProxy</title>
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <main class="container">
-    <div class="logo">Frogs<span>Proxy</span></div>
+  <div class="browser">
 
-    <p class="subtitle">
-      A little corner of the internet.
-    </p>
+    <!-- Browser header -->
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-icon">🐸</span>
+        Frogs<span>Proxy</span>
+      </div>
 
-    <form class="search-box" id="proxyForm">
-      <input
-        id="urlInput"
-        type="text"
-        placeholder="Enter a website URL..."
-        autocomplete="off"
-      />
-      <button type="submit">Browse</button>
-    </form>
+      <div class="top-actions">
+        <button class="icon-button" title="Home" id="homeButton">⌂</button>
+      </div>
+    </header>
 
-    <p id="message">
-      Welcome! Your browser homepage is ready.
-    </p>
-
-    <div class="footer">
-      FrogsProxy · Made with GitHub
+    <!-- Browser tabs -->
+    <div class="tabs" id="tabs">
+      <div class="tab active">
+        <span>New Tab</span>
+        <span class="tab-close">×</span>
+      </div>
+      <button class="new-tab" id="newTab">+</button>
     </div>
-  </main>
-    <script src="script.js"></script>
- </body>
+
+    <!-- Navigation bar -->
+    <nav class="navigation">
+      <button class="nav-button" id="backButton" title="Back">←</button>
+      <button class="nav-button" id="forwardButton" title="Forward">→</button>
+      <button class="nav-button" id="refreshButton" title="Refresh">↻</button>
+
+      <form id="proxyForm" class="address-bar">
+        <span class="lock-icon">⌕</span>
+        <input
+          id="urlInput"
+          type="text"
+          placeholder="Search or enter a website address..."
+          autocomplete="off"
+        >
+        <button type="submit" class="go-button">Go</button>
+      </form>
+    </nav>
+
+    <!-- Main browser area -->
+    <main class="browser-content" id="browserContent">
+
+      <section class="welcome-screen" id="welcomeScreen">
+        <div class="welcome-logo">🐸</div>
+
+        <h1>Welcome to <span>FrogsProxy</span></h1>
+
+        <p>Your little corner of the internet.</p>
+
+        <form id="homeForm" class="home-search">
+          <input
+            id="homeInput"
+            type="text"
+            placeholder="Where would you like to go?"
+            autocomplete="off"
+          >
+          <button type="submit">Browse</button>
+        </form>
+
+        <div class="quick-links">
+          <div class="quick-link">🌐 <span>Explore the web</span></div>
+          <div class="quick-link">✨ <span>Simple browsing</span></div>
+        </div>
+      </section>
+
+      <section class="loading-screen" id="loadingScreen" hidden>
+        <div class="loader"></div>
+        <p id="message">Preparing your page...</p>
+      </section>
+
+      <section class="page-screen" id="pageScreen" hidden>
+        <h2 id="pageTitle">Website</h2>
+        <p id="pageAddress"></p>
+        <p class="notice">
+          The browser interface is ready. Proxy browsing will be connected
+          in a future step.
+        </p>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="browser-footer">
+      <span>FrogsProxy</span>
+      <span>Made with 🐸</span>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
 </html>
